@@ -1,0 +1,30 @@
+---
+layout: page.njk
+title: Coaching
+description: Coaching for mobile bar owners is a later phase and is not open. The format and price are not set. Join the waitlist if you want a note when that changes.
+deck: Not open. One-to-one, group, or both is still undecided, and no price has been set.
+---
+<p class="soon"><strong>Later phase. Not open.</strong> There is no coaching calendar, no package, and no way to pay. The format might be one-to-one, a group, or both. That decision is not made, so this page will not pretend it is.</p>
+<p>When coaching exists, Booking Desk is the tool used in it: inquiries, proposals, the calendar and deposits. You can read the <a href="/booking-desk/">Booking Desk</a> page now. The trial is separate from this waitlist.</p>
+
+<h2>Waitlist</h2>
+<p>Leave your name if you want to hear when coaching is actually offered. This is not a booking.</p>
+<form class="form" name="coaching-waitlist" method="POST" action="/thank-you/" data-netlify="true" netlify-honeypot="bot-field">
+  <p class="honeypot">
+    <label>Do not fill this out: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+  </p>
+  <div class="field">
+    <label for="coach-name">Name</label>
+    <input id="coach-name" name="name" type="text" required autocomplete="name" maxlength="200">
+  </div>
+  <div class="field">
+    <label for="coach-email">Email</label>
+    <input id="coach-email" name="email" type="email" required autocomplete="email" inputmode="email" maxlength="200">
+  </div>
+  <div class="field">
+    <label for="coach-note">Note <span class="form-note">(optional)</span></label>
+    <textarea id="coach-note" name="note" maxlength="2000"></textarea>
+  </div>
+  <button class="btn btn-primary" type="submit">Join the waitlist</button>
+  <p class="form-note">We use this to contact you if coaching opens. See the <a href="/privacy/">privacy policy</a>.</p>
+</form>

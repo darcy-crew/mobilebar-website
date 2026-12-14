@@ -1,0 +1,15 @@
+<form class="form" name="newsletter" method="POST" action="/thank-you/" data-netlify="true" netlify-honeypot="bot-field">
+  <input type="hidden" name="subject" value="mobilebar.ca list: {{ interest }}">
+  <p class="honeypot">
+    <label>Do not fill this out: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+  </p>
+  <input type="hidden" name="interest" value="{{ interest }}">
+  <div class="field">
+    <label for="{{ id }}">Email</label>
+    <input id="{{ id }}" name="email" type="email" required autocomplete="email" inputmode="email" maxlength="200" spellcheck="false" aria-describedby="{{ id }}-note">
+  </div>
+  <button class="btn btn-primary" type="submit">{{ button or "Email me" }}</button>
+  <p class="form-note" id="{{ id }}-note">
+    {% if note %}{{ note | safe }}{% else %}We use this to send what you asked for and occasional notes from mobilebar.ca. You can ask to be removed. See the <a href="/privacy/">privacy policy</a>.{% endif %}
+  </p>
+</form>

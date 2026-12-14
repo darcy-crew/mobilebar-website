@@ -1,0 +1,38 @@
+---
+layout: page.njk
+title: Guides
+description: Free guides for starting a mobile bar in Canada, grouped by licences, pricing, bookings, menus and the first decisions.
+deck: Practical drafts with links to official sources. Licensing and tax pages are general information, not advice.
+---
+<nav class="category-links" aria-label="Guide categories">
+  {% for cat in categories %}
+    <a href="/guides/{{ cat.slug }}/">{{ cat.name }}</a>
+  {% endfor %}
+</nav>
+
+<div class="stack" style="margin-top:1.5rem">
+  {% for cat in categories %}
+  <section aria-labelledby="cat-{{ cat.slug }}">
+    <h2 id="cat-{{ cat.slug }}">{{ cat.name }}</h2>
+    <p>{{ cat.description }}</p>
+    <div class="grid-2">
+      {% for guide in collections.guides %}
+        {% if guide.data.category == cat.slug %}
+          {% include "partials/guide-card.njk" %}
+        {% endif %}
+      {% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+</div>
+
+<section class="section" aria-labelledby="guides-signup">
+  <h2 id="guides-signup">Get the checklist</h2>
+  <p>The file is coming soon. The email list is how we will send it.</p>
+  {% set id = "guides-checklist" %}
+  {% set interest = "checklist" %}
+  {% set button = "Email me the checklist" %}
+  {% include "partials/signup.njk" %}
+</section>
+
+{% include "partials/booking-desk.njk" %}

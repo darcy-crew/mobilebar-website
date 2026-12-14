@@ -1,0 +1,33 @@
+---
+layout: page.njk
+title: Contact
+description: Contact mobilebar.ca. A public email address is not published yet. The form comes to the people behind the site.
+deck: Send a note with the form. A public contact email will be added when one is chosen.
+---
+<p>A public contact email will be added: <span class="blank">[Contact email]</span>.</p>
+<p>Social accounts for mobilebar.ca are not set up. The accounts below belong to Bubbles and Brews, the bar, and are labelled that way. They are not mobilebar.ca accounts.</p>
+<ul>
+  <li>Bubbles and Brews on Instagram: <a href="https://www.instagram.com/bubblesandbrewscanada">instagram.com/bubblesandbrewscanada</a></li>
+  <li>Bubbles and Brews on Facebook: <a href="https://www.facebook.com/bubblesandbrewscanada">facebook.com/bubblesandbrewscanada</a></li>
+  <li>Bubbles and Brews website: <a href="https://bubblesandbrews.ca/">bubblesandbrews.ca</a></li>
+</ul>
+
+<h2>Send a message</h2>
+<form class="form" name="contact" method="POST" action="/thank-you/message/" data-netlify="true" netlify-honeypot="bot-field">
+  <p class="honeypot">
+    <label>Do not fill this out: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+  </p>
+  <div class="field">
+    <label for="contact-name">Name</label>
+    <input id="contact-name" name="name" type="text" required autocomplete="name" maxlength="200">
+  </div>
+  <div class="field">
+    <label for="contact-email">Email</label>
+    <input id="contact-email" name="email" type="email" required autocomplete="email" inputmode="email" maxlength="200">
+  </div>
+  <div class="field">
+    <label for="contact-message">Message</label>
+    <textarea id="contact-message" name="message" required maxlength="5000"></textarea>
+  </div>
+  <button class="btn btn-primary" type="submit">Send the message</button>
+</form>

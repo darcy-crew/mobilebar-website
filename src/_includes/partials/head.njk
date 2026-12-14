@@ -1,0 +1,71 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% set pageTitle = seoTitle if seoTitle else title ~ " | " ~ site.name %}
+<title>{{ pageTitle }}</title>
+<meta name="description" content="{{ description }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta name="theme-color" content="#1E2E3D">
+<meta name="robots" content="{{ robots if robots else 'index, follow' }}">
+<meta property="og:site_name" content="mobilebar.ca">
+<meta property="og:locale" content="en_CA">
+<meta property="og:type" content="{{ 'article' if (tags and 'guide' in tags) else 'website' }}">
+<meta property="og:title" content="{{ pageTitle }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:image" content="{{ site.url }}/assets/images/og.png">
+<meta property="og:image:alt" content="mobilebar.ca logo: a mobile bar cart with a maple leaf">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ pageTitle }}">
+<meta name="twitter:description" content="{{ description }}">
+<meta name="twitter:image" content="{{ site.url }}/assets/images/og.png">
+<meta name="twitter:image:alt" content="mobilebar.ca logo: a mobile bar cart with a maple leaf">
+<link rel="icon" href="/assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/assets/icons/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="/assets/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "mobilebar.ca",
+  "url": "https://mobilebar.ca/",
+  "logo": "https://mobilebar.ca/assets/images/logo.png",
+  "description": {{ site.description | json | safe }},
+  "sameAs": [
+    "https://bubblesandbrews.ca/",
+    "https://bookingdesk.ca/"
+  ]
+}
+</script>
+{% if tags and "guide" in tags %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ title | json | safe }},
+  "description": {{ description | json | safe }},
+  "datePublished": "{{ page.date | isoDate }}",
+  "dateModified": "{{ page.date | isoDate }}",
+  "inLanguage": "en-CA",
+  "mainEntityOfPage": "{{ site.url }}{{ page.url }}",
+  "image": "{{ site.url }}/assets/images/og.png",
+  "author": {
+    "@type": "Organization",
+    "name": "mobilebar.ca",
+    "url": "https://mobilebar.ca/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "mobilebar.ca",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://mobilebar.ca/assets/images/logo.png"
+    }
+  }
+}
+</script>
+{% endif %}

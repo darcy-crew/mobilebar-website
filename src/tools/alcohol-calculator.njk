@@ -1,0 +1,91 @@
+---
+layout: page.njk
+title: Alcohol quantity calculator
+description: Estimate how much beer, wine, spirits and non-alcoholic drink to order for an event. An ordering worksheet, not a serving recommendation.
+deck: Guests times hours times a planning rate, split across beer, wine, spirits and a non-alcoholic option.
+breadcrumbParent: Tools
+breadcrumbParentUrl: /tools/
+script: /assets/js/calculator.js
+---
+<p>This is an ordering estimate only. It is not a serving recommendation, a licence condition, or a promise about how your guests will actually drink. Read the assumptions in <a href="/guides/how-much-alcohol-for-an-event/">How much alcohol for an event</a>.</p>
+
+<form class="form" data-calculator action="#estimate">
+  <div class="calc-grid">
+    <div class="field">
+      <label for="guests">Guests</label>
+      <input id="guests" name="guests" type="number" min="1" step="1" required inputmode="numeric" autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="hours">Hours</label>
+      <input id="hours" name="hours" type="number" min="0.5" step="0.5" required inputmode="decimal" autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="rate">Drinks per guest per hour</label>
+      <input id="rate" name="rate" type="number" min="0.1" step="0.1" value="1" required inputmode="decimal" autocomplete="off">
+    </div>
+  </div>
+  <div class="calc-split">
+    <div class="field">
+      <label for="beer">Beer or cider share (%)</label>
+      <input id="beer" name="beer" type="number" min="0" max="100" step="1" value="40" required inputmode="numeric">
+    </div>
+    <div class="field">
+      <label for="wine">Wine share (%)</label>
+      <input id="wine" name="wine" type="number" min="0" max="100" step="1" value="30" required inputmode="numeric">
+    </div>
+    <div class="field">
+      <label for="spirits">Spirits share (%)</label>
+      <input id="spirits" name="spirits" type="number" min="0" max="100" step="1" value="20" required inputmode="numeric">
+    </div>
+    <div class="field">
+      <label for="nonalcoholic">Non-alcoholic share (%)</label>
+      <input id="nonalcoholic" name="nonalcoholic" type="number" min="0" max="100" step="1" value="10" required inputmode="numeric">
+    </div>
+  </div>
+  <div class="field">
+    <label for="buffer">
+      <input id="buffer" name="buffer" type="checkbox" checked>
+      Add a 10% spare for spillage and a change of mind
+    </label>
+  </div>
+  <button class="btn btn-primary" type="submit">Calculate the order</button>
+</form>
+
+<div class="result" id="estimate" data-calculator-result aria-live="polite"></div>
+<noscript>
+  <p class="note">The calculator needs JavaScript. The same assumptions are written out in <a href="/guides/how-much-alcohol-for-an-event/">How much alcohol for an event</a>: 355 ml beer, 150 ml wine (5 glasses in a 750 ml bottle), 45 ml spirits (16 pours in a 750 ml bottle), and an optional 10% spare.</p>
+</noscript>
+
+<section class="section" aria-labelledby="email-estimate">
+  <h2 id="email-estimate">Email yourself this estimate</h2>
+  <p>Run the calculator first if you want the summary filled in. Sending this form does not create an account. The downloadable worksheet is still coming soon.</p>
+  <form class="form" name="calculator-email" method="POST" action="/thank-you/" data-netlify="true" netlify-honeypot="bot-field">
+    <p class="honeypot">
+      <label>Do not fill this out: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+    </p>
+    <div class="field">
+      <label for="calc-email">Email</label>
+      <input id="calc-email" name="email" type="email" required autocomplete="email" inputmode="email" maxlength="200">
+    </div>
+    <div class="field">
+      <label for="calc-guests">Guests</label>
+      <input id="calc-guests" name="guests" type="number" min="1" inputmode="numeric">
+    </div>
+    <div class="field">
+      <label for="calc-hours">Hours</label>
+      <input id="calc-hours" name="hours" type="number" min="0" step="0.5" inputmode="decimal">
+    </div>
+    <div class="field">
+      <label for="calc-rate">Drinks per guest per hour</label>
+      <input id="calc-rate" name="rate" type="number" min="0" step="0.1" inputmode="decimal">
+    </div>
+    <div class="field">
+      <label for="estimate-summary">Summary</label>
+      <textarea id="estimate-summary" name="summary" data-estimate-summary maxlength="2000"></textarea>
+    </div>
+    <button class="btn btn-primary" type="submit">Email me this estimate</button>
+    <p class="form-note">We use this to send what you asked for. See the <a href="/privacy/">privacy policy</a>.</p>
+  </form>
+</section>
+
+{% include "partials/booking-desk.njk" %}

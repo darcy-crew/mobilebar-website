@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  {% include "partials/head.njk" %}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  {% include "partials/header.njk" %}
+  <main id="main">
+    {{ content | safe }}
+  </main>
+  {% include "partials/footer.njk" %}
+  <script src="/assets/js/nav.js" defer></script>
+  {% if script %}
+  <script src="{{ script }}" defer></script>
+  {% endif %}
+</body>
+</html>

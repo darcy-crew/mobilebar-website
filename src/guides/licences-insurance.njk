@@ -1,0 +1,20 @@
+---
+layout: page.njk
+title: Licences and insurance
+description: Guides that point to liquor licensing, insurance questions and GST for Canadian mobile bar owners. Not legal or tax advice.
+deck: Where to look up liquor licensing, insurance questions and GST. General information, with links to official sources.
+breadcrumbParent: Guides
+breadcrumbParentUrl: /guides/
+---
+<nav class="category-links" aria-label="Guide categories">
+  {% for cat in categories %}
+    <a href="/guides/{{ cat.slug }}/" {% if cat.slug == "licences-insurance" %}aria-current="page"{% endif %}>{{ cat.name }}</a>
+  {% endfor %}
+</nav>
+<div class="grid-2" style="margin-top:1.5rem">
+  {% for guide in collections.guides %}
+    {% if guide.data.category == "licences-insurance" %}
+      {% include "partials/guide-card.njk" %}
+    {% endif %}
+  {% endfor %}
+</div>

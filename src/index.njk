@@ -1,0 +1,101 @@
+---
+layout: base.njk
+title: Start a mobile bar in Canada
+seoTitle: mobilebar.ca | Start a mobile bar in Canada
+description: Startup resources, premium guides, giveaways, and podcasts or webinars for people starting a mobile bar in Canada.
+---
+<section class="hero wrap">
+  <div class="hero-logo">
+    {% include "partials/logo.njk" %}
+  </div>
+  <h1>Start and grow a mobile bar in Canada</h1>
+  <p class="deck">Startup resources, premium guides, giveaways, and podcasts or webinars for people starting a mobile bar in Canada.</p>
+  <div class="hero-actions">
+    <a class="btn btn-primary" href="/free/#checklist">Get the free checklist</a>
+    <a class="btn btn-secondary" href="/start-here/">Start here</a>
+  </div>
+</section>
+
+<section class="cred" aria-label="About the people teaching">
+  <div class="wrap cred-inner">
+    <p><strong>Bubbles and Brews</strong> Pouring since 2020, with more than 60 events.</p>
+    <p><strong>Calgary dry hire</strong> A restored vintage Piaggio Ape, with two taps. One tap is always non-alcoholic.</p>
+  </div>
+</section>
+
+<section class="section wrap" aria-labelledby="downloads-heading">
+  <div class="section-head">
+    <h2 id="downloads-heading">Start with something you can use</h2>
+    <p>Three free pieces. The downloadable files are still being finished. The calculator is already on the site.</p>
+  </div>
+  <div class="grid-3">
+    <a class="card" href="/free/#checklist">
+      <h3>Canadian startup checklist</h3>
+      <p>Decisions, registrations and official sources to work through before the first booking.</p>
+    </a>
+    <div class="card">
+      <h3><a href="/free/#calculator">Alcohol quantity calculator</a></h3>
+      <p>Turn a guest count into an ordering estimate. The downloadable worksheet is coming soon.</p>
+      <p><a href="/tools/alcohol-calculator/">Use the live calculator</a></p>
+    </div>
+    <a class="card" href="/free/#inquiry">
+      <h3>Inquiry-reply template</h3>
+      <p>A short reply you can adapt when someone asks if you are free.</p>
+    </a>
+  </div>
+</section>
+
+<section class="section wrap" aria-labelledby="guides-heading">
+  <div class="section-head">
+    <h2 id="guides-heading">Featured guides</h2>
+    <p>Practical drafts, with links to official sources where the rules live. <a href="/guides/">All guides</a>.</p>
+  </div>
+  <div class="grid-2">
+    {% for guide in collections.guides %}
+      {% if guide.data.featured %}
+        {% include "partials/guide-card.njk" %}
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section wrap" aria-labelledby="starter-heading">
+  <div class="section-head">
+    <h2 id="starter-heading">Starter Kit</h2>
+  </div>
+  <div class="card">
+    <p><span class="badge">Price to be announced</span></p>
+    <p>A premium set for when you are ready to quote: a pricing calculator, a quote or proposal, a contract and terms starter, an event-day checklist, and a menu template. The price is not set, and the files are not for sale yet.</p>
+    <p><a class="btn btn-secondary" href="/premium-guides/starter-kit/">See the Starter Kit</a></p>
+  </div>
+</section>
+
+<section class="section wrap" aria-labelledby="coming-heading">
+  <div class="section-head">
+    <h2 id="coming-heading">Still being built</h2>
+  </div>
+  <div class="grid-2">
+    <a class="card" href="/giveaways/">
+      <p class="eyebrow">Giveaways</p>
+      <h3>Coming soon</h3>
+      <p>When a giveaway opens, the rules will be posted first. Nothing is open to enter yet.</p>
+    </a>
+    <a class="card" href="/podcast-webinars/">
+      <p class="eyebrow">Podcast and webinars</p>
+      <h3>Coming soon</h3>
+      <p>No episodes or webinar dates yet. You can ask to be emailed when they start.</p>
+    </a>
+  </div>
+</section>
+
+<section class="section wrap" aria-labelledby="desk-home-heading">
+  <h2 id="desk-home-heading" class="visually-hidden">Booking Desk</h2>
+  {% include "partials/booking-desk.njk" %}
+</section>
+
+<section class="section wrap" aria-labelledby="people-heading">
+  <div class="section-head">
+    <h2 id="people-heading">Darcy and Cindy</h2>
+    <p>They run Bubbles and Brews, a Calgary dry-hire bar in a restored vintage Piaggio Ape, and they built Booking Desk for the booking work around it. <a href="/about/">Read about them</a>.</p>
+  </div>
+</section>

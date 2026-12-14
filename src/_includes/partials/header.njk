@@ -1,0 +1,21 @@
+<header class="site-header">
+  <div class="header-bar">
+    <a class="brand" href="/" {% if page.url == "/" %}aria-current="page"{% endif %}>
+      {% include "partials/logo.njk" %}
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle-text">Menu</span>
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Primary">
+      <ul>
+        <li><a href="/start-here/" {% if page.url == "/start-here/" %}aria-current="page"{% endif %}>Start Here</a></li>
+        <li><a href="/guides/" {% if page.url == "/guides/" or (page.url | startsWith("/guides/")) %}aria-current="page"{% endif %}>Guides</a></li>
+        <li><a href="/free/" {% if page.url == "/free/" %}aria-current="page"{% endif %}>Free Downloads</a></li>
+        <li><a href="/premium-guides/" {% if page.url | startsWith("/premium-guides/") %}aria-current="page"{% endif %}>Premium Guides</a></li>
+        <li><a href="/podcast-webinars/" {% if page.url | startsWith("/podcast-webinars/") %}aria-current="page"{% endif %}>Podcast &amp; Webinars</a></li>
+        <li><a href="/booking-desk/" {% if page.url == "/booking-desk/" %}aria-current="page"{% endif %}>Booking Desk</a></li>
+        <li><a href="/about/" {% if page.url == "/about/" %}aria-current="page"{% endif %}>About</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>

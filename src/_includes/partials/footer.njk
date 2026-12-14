@@ -1,0 +1,41 @@
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h2>Explore</h2>
+      <ul>
+        <li><a href="/start-here/">Start here</a></li>
+        <li><a href="/guides/">Guides</a></li>
+        <li><a href="/free/">Free downloads</a></li>
+        <li><a href="/giveaways/">Giveaways</a></li>
+        <li><a href="/premium-guides/">Premium guides</a></li>
+        <li><a href="/tools/">Tools</a></li>
+        <li><a href="/podcast-webinars/">Podcast and webinars</a></li>
+        <li><a href="/booking-desk/">Booking Desk</a></li>
+        <li><a href="/coaching/">Coaching waitlist</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        <li><a href="{{ site.bubbles }}">Bubbles and Brews</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Legal</h2>
+      <ul>
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/terms/">Terms of use</a></li>
+        <li><a href="/refunds/">Refund policy</a></li>
+        <li><a href="/giveaways/rules/">Giveaway official rules</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Email list</h2>
+      <p>Guides, the checklist and the next giveaway. No daily drip.</p>
+      {% set id = "footer-email" %}
+      {% set interest = "general" %}
+      {% set button = "Join the list" %}
+      {% include "partials/signup.njk" %}
+    </div>
+  </div>
+  <div class="wrap legal-line">
+    <p>© {{ site.year }} mobilebar.ca. Startup resources for Canadian mobile bar founders, from the people behind Bubbles and Brews.</p>
+  </div>
+</footer>

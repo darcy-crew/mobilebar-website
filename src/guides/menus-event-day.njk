@@ -1,0 +1,20 @@
+---
+layout: page.njk
+title: Menus and event day
+description: Guides on planning what a mobile bar pours, how much to bring, and how to run the event, including a cold Alberta night.
+deck: Plan what to pour, how much to bring, and how to run the event, including a cold Alberta night.
+breadcrumbParent: Guides
+breadcrumbParentUrl: /guides/
+---
+<nav class="category-links" aria-label="Guide categories">
+  {% for cat in categories %}
+    <a href="/guides/{{ cat.slug }}/" {% if cat.slug == "menus-event-day" %}aria-current="page"{% endif %}>{{ cat.name }}</a>
+  {% endfor %}
+</nav>
+<div class="grid-2" style="margin-top:1.5rem">
+  {% for guide in collections.guides %}
+    {% if guide.data.category == "menus-event-day" %}
+      {% include "partials/guide-card.njk" %}
+    {% endif %}
+  {% endfor %}
+</div>

@@ -1,0 +1,56 @@
+---
+layout: page.njk
+title: Podcast and webinars
+description: A podcast and webinars for people starting a mobile bar in Canada are coming soon. No episodes, guests or dates are posted yet.
+deck: Nothing has been recorded or scheduled. You can ask to be emailed when a show exists.
+---
+<p class="soon"><strong>Coming soon.</strong> There are no episode titles, guest names, dates or podcast-app links, because there are no episodes yet.</p>
+<div class="grid-2">
+  <a class="card" href="/podcast-webinars/episodes/">
+    <h2>Episodes</h2>
+    <p>Coming soon.</p>
+  </a>
+  <a class="card" href="/podcast-webinars/webinars/">
+    <h2>Webinars</h2>
+    <p>Coming soon.</p>
+  </a>
+</div>
+
+<section class="section" aria-labelledby="podcast-list">
+  <h2 id="podcast-list">Email me when a podcast episode is published</h2>
+  {% set id = "podcast-email" %}
+  {% set interest = "podcast" %}
+  {% set button = "Email me when an episode is out" %}
+  {% include "partials/signup.njk" %}
+</section>
+
+<section class="section" aria-labelledby="webinar-list">
+  <h2 id="webinar-list">Email me when a webinar is scheduled</h2>
+  {% set id = "webinar-email" %}
+  {% set interest = "webinar" %}
+  {% set button = "Email me when a webinar is scheduled" %}
+  {% include "partials/signup.njk" %}
+</section>
+
+<section class="section" aria-labelledby="suggest">
+  <h2 id="suggest">Suggest a topic</h2>
+  <p>When shows exist, Booking Desk may be discussed as the booking tool Darcy and Cindy use. There is nothing to listen to yet.</p>
+  <form class="form" name="topic-suggestion" method="POST" action="/thank-you/message/" data-netlify="true" netlify-honeypot="bot-field">
+    <p class="honeypot">
+      <label>Do not fill this out: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+    </p>
+    <div class="field">
+      <label for="topic-name">Name</label>
+      <input id="topic-name" name="name" type="text" required autocomplete="name" maxlength="200">
+    </div>
+    <div class="field">
+      <label for="topic-email">Email</label>
+      <input id="topic-email" name="email" type="email" required autocomplete="email" inputmode="email" maxlength="200">
+    </div>
+    <div class="field">
+      <label for="topic-suggestion">Suggestion</label>
+      <textarea id="topic-suggestion" name="suggestion" required maxlength="2000"></textarea>
+    </div>
+    <button class="btn btn-primary" type="submit">Send the suggestion</button>
+  </form>
+</section>

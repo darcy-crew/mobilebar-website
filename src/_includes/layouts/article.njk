@@ -1,0 +1,74 @@
+---
+layout: base.njk
+---
+<article class="wrap page">
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <a href="/">Home</a>
+    <span aria-hidden="true">/</span>
+    <a href="/guides/">Guides</a>
+    <span aria-hidden="true">/</span>
+    {% for cat in categories %}
+      {% if cat.slug == category %}
+        <a href="/guides/{{ cat.slug }}/">{{ cat.name }}</a>
+        <span aria-hidden="true">/</span>
+      {% endif %}
+    {% endfor %}
+    <span aria-current="page">{{ title }}</span>
+  </nav>
+  <header class="page-header">
+    {% for cat in categories %}
+      {% if cat.slug == category %}
+        <p class="eyebrow"><a href="/guides/{{ cat.slug }}/">{{ cat.name }}</a></p>
+      {% endif %}
+    {% endfor %}
+    <h1>{{ title }}</h1>
+    <p class="deck">{{ description }}</p>
+    <p class="meta"><time datetime="{{ page.date | isoDate }}">{{ page.date | longDate }}</time></p>
+  </header>
+  {% if regulatory %}
+  <aside class="note">
+    <p><strong>General information, not advice.</strong> Licensing, tax, insurance and food rules change, and they are not the same in every province or city. This guide points you to official sources. It is not legal, tax, insurance or licensing advice. Confirm your own setup with the regulator and with qualified professionals.</p>
+  </aside>
+  {% endif %}
+  <div class="prose">
+    {{ content | safe }}
+  </div>
+  {% if download and downloads[download] %}
+  {% set item = downloads[download] %}
+  <aside class="card" style="margin-top:2rem">
+    <p class="eyebrow">Matched download</p>
+    <h2>{{ item.title }}</h2>
+    <p><span class="badge">Coming soon</span></p>
+    <p>{{ item.text }}</p>
+    {% if item.linkLabel %}
+      <p><a href="{{ item.href }}">{{ item.linkLabel }}</a></p>
+    {% endif %}
+    {% set id = "article-" + download %}
+    {% set interest = item.interest %}
+    {% set button = item.button %}
+    {% include "partials/signup.njk" %}
+  </aside>
+  {% endif %}
+  <section class="related" aria-labelledby="related-heading">
+    <h2 id="related-heading">Related guides</h2>
+    <div class="grid-3">
+      {% set related = {cards: []} %}
+      {% for guide in collections.guides %}
+        {% if related.cards.length < 3 and guide.url != page.url and guide.data.category == category %}
+          {% set unused = related.cards.push(guide) %}
+        {% endif %}
+      {% endfor %}
+      {% for guide in collections.guides %}
+        {% if related.cards.length < 3 and guide.url != page.url and guide.data.category != category %}
+          {% set unused = related.cards.push(guide) %}
+        {% endif %}
+      {% endfor %}
+      {% for guide in related.cards %}
+        {% include "partials/guide-card.njk" %}
+      {% endfor %}
+    </div>
+  </section>
+  <div style="margin-top:1.5rem">
+    {% include "partials/booking-desk.njk" %}
+  </div>
+</article>

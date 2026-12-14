@@ -1,0 +1,20 @@
+---
+layout: page.njk
+title: Pricing and packages
+description: Guides on building mobile bar packages and quotes from your own costs, rather than copying someone else’s price list.
+deck: Build packages and quotes you can explain, using your own costs rather than a copied price list.
+breadcrumbParent: Guides
+breadcrumbParentUrl: /guides/
+---
+<nav class="category-links" aria-label="Guide categories">
+  {% for cat in categories %}
+    <a href="/guides/{{ cat.slug }}/" {% if cat.slug == "pricing" %}aria-current="page"{% endif %}>{{ cat.name }}</a>
+  {% endfor %}
+</nav>
+<div class="grid-2" style="margin-top:1.5rem">
+  {% for guide in collections.guides %}
+    {% if guide.data.category == "pricing" %}
+      {% include "partials/guide-card.njk" %}
+    {% endif %}
+  {% endfor %}
+</div>
