@@ -9,7 +9,7 @@ download: starter
 regulatory: false
 ---
 
-A package price is a promise you can still live with after fuel, staff, glassware and a cracked tap. Copying another bar’s public price list feels efficient and usually is not. Their trailer, their city, their insurance and their Saturday are not yours. Bubbles and Brews publishes its own packages on its own site. Those prices are not repeated here, and they are not the lesson. The numbers below are made-up teaching figures. They are not a market survey, not a recommended rate, and not what you should charge.
+A package price is a promise you can still live with after fuel, staff, glassware and a cracked tap. Copying another bar’s public price list feels efficient and usually is not. Their trailer, their city, their insurance and their Saturday are not yours. Bubbles and Brews Canada publishes its own packages on its own site. Those prices are not repeated here, and they are not the lesson. The numbers below are made-up teaching figures. They are not a market survey, not a recommended rate, and not what you should charge.
 
 ## Start with a cost sheet, not a vibe
 
@@ -26,7 +26,7 @@ List what it costs you to leave the yard for a four-hour event. Use your invoice
 | Consumables and card fees | $25 |
 | Made-up total before profit | $499 |
 
-Nothing in that table is a Bubbles and Brews figure. The hourly wage is not a claim about Alberta wages. The mileage rate is not a CRA automobile allowance. Replace the entire table. If your real total is $900 or $300, the rest of the method still works and the fake $499 does not.
+Nothing in that table is a Bubbles and Brews Canada figure. The hourly wage is not a claim about Alberta wages. The mileage rate is not a CRA automobile allowance. Replace the entire table. If your real total is $900 or $300, the rest of the method still works and the fake $499 does not.
 
 ## Add profit and a floor
 

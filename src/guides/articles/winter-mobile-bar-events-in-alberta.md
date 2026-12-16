@@ -31,7 +31,7 @@ Staff need winter clothing they can still pour in, a warm-up spot that is not th
 
 Pathways ice over where guests carry drinks. Ask the venue who salts or sands, and keep your own mat or a plan for the square metre you occupy. Glass on ice is a worse slip than glass on grass. Have a bin with a lid so empties do not roll under snow. Lighting fails early. A headlamp for load-in is ordinary kit, not drama.
 
-The non-alcoholic option still matters, and it matters more when people are driving on winter roads. One tap that is always non-alcoholic is how Bubbles and Brews runs in every season, not only in July. Hot drinks can be welcome. If you serve them, you are now in food-safety and burn territory: lids, stable urns, and a surface that is not a folding table on a slope. Ask Alberta’s food-safety resources, linked from the Alberta licensing guide, if you are preparing anything rather than handing over a sealed can.
+The non-alcoholic option still matters, and it matters more when people are driving on winter roads. One tap that is always non-alcoholic is how Bubbles and Brews Canada runs in every season, not only in July. Hot drinks can be welcome. If you serve them, you are now in food-safety and burn territory: lids, stable urns, and a surface that is not a folding table on a slope. Ask Alberta’s food-safety resources, linked from the Alberta licensing guide, if you are preparing anything rather than handing over a sealed can.
 
 ## Carbon monoxide is not a comfort tip
 

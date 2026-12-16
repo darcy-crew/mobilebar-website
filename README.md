@@ -1,6 +1,6 @@
 # mobilebar.ca
 
-mobilebar.ca is a static site of startup resources for people starting a mobile bar in Canada. It publishes free guides, a live alcohol-quantity calculator, and pages for downloads, giveaways, premium files, a podcast and webinars, Booking Desk, and a later coaching offer. Darcy and Cindy, who run Bubbles and Brews in Calgary, are the people behind it.
+mobilebar.ca is a static site of startup resources for people starting a mobile bar in Canada. It publishes free guides, a live alcohol-quantity calculator, and pages for downloads, giveaways, premium files, a podcast and webinars, Booking Desk, and a later coaching offer. Darcy and Cindy, who run Bubbles and Brews Canada in Calgary, are the people behind it.
 
 The site is built with [Eleventy](https://www.11ty.dev/) 3. Pages live in `src/` as Nunjucks. Guides live in `src/guides/articles/` as Markdown. The generated site is written to `_site/`, which is not committed.
 
@@ -72,6 +72,6 @@ These are printed on the site as blanks or stated as unfinished. Do not invent t
 - A giveaway, only after finished rules are posted
 - Coaching format and price, only when coaching is actually offered
 - Photos of Darcy, Cindy, and the bar, when real ones are ready
-- Social accounts for mobilebar.ca, if they are created. The Instagram and Facebook links on the contact page are Bubbles and Brews, the bar, and must stay labelled that way
+- Social accounts for mobilebar.ca, if they are created. The Instagram and Facebook links on the contact page are Bubbles and Brews Canada, the bar, and must stay labelled that way
 
 Booking Desk’s price on this site is the approved offer: **$39 CAD per month for the first 6 months, then $49 CAD per month**, with a 14-day trial and no card. Do not replace it with a different price from bookingdesk.ca unless the owner changes this offer.

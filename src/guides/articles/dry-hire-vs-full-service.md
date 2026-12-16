@@ -1,6 +1,6 @@
 ---
 title: Dry hire versus full service
-description: Dry hire means the client supplies the drinks. Full service means you do. How to choose a model, with Bubbles and Brews as a dry-hire example.
+description: Dry hire means the client supplies the drinks. Full service means you do. How to choose a model, with Bubbles and Brews Canada as a dry-hire example.
 category: starting-out
 order: 7
 date: 2026-12-14
@@ -15,13 +15,13 @@ Every mobile bar sells one of two things, even when the website uses softer word
 
 In a dry hire, you bring the bar and the work of running it. The client buys the alcohol, and usually the mixers and the ice, unless your quote says otherwise. You might still sell the hire of glassware, staff, travel and a menu plan. You are not the liquor store.
 
-This is the model Bubbles and Brews uses in Calgary. The bar is a restored vintage Piaggio Ape with two taps, and one of those taps is always non-alcoholic. The client supplies what goes in the other tap and in the bottles. That is a real operating choice, not a slogan. It keeps the business out of stocking, storing and retailing liquor, and it puts the product choice with the host, who often already cares which wine their family drinks.
+This is the model Bubbles and Brews Canada uses in Calgary. The bar is a restored vintage Piaggio Ape with two taps, and one of those taps is always non-alcoholic. The client supplies what goes in the other tap and in the bottles. That is a real operating choice, not a slogan. It keeps the business out of stocking, storing and retailing liquor, and it puts the product choice with the host, who often already cares which wine their family drinks.
 
 Dry hire is not “unlicensed by default.” Who needs a liquor permission still depends on who provides the liquor and on the province. In Alberta, ask AGLC about your exact setup. The pages to start from are in [Alberta mobile bar licences and permits](/guides/alberta-mobile-bar-licences-and-permits/). In other provinces, start with [Special event licences in Canada](/guides/special-event-licences-in-canada/). Tell the regulator you do not sell the liquor, and ask what they still need from you and from the host. Write down the answer.
 
 The client-facing sentence should be dull and complete. For example: “You purchase all alcohol and mix. We bring the bar, two staff, glassware and ice service for four hours. One tap is set up for a non-alcoholic pour.” Change the details to match your offer. Do not leave “mix” and “ice” to be discovered in the parking lot.
 
-A dry hire can still include add-ons that are not liquor. Bubbles and Brews offers a Frozen Bar add-on. What it includes is described on their site, [Frozen Bar](https://bubblesandbrews.ca/frozen-bar). This guide is not a build manual for a slush machine, and it does not list a price for that add-on. If you add equipment, say who operates it, who supplies the product, and whether a food rule applies. Then price the add-on from your costs, using the method in [How to price mobile bar packages](/guides/how-to-price-mobile-bar-packages/).
+A dry hire can still include add-ons that are not liquor. Bubbles and Brews Canada offers a Frozen Bar add-on. What it includes is described on their site, [Frozen Bar](https://bubblesandbrews.ca/frozen-bar). This guide is not a build manual for a slush machine, and it does not list a price for that add-on. If you add equipment, say who operates it, who supplies the product, and whether a food rule applies. Then price the add-on from your costs, using the method in [How to price mobile bar packages](/guides/how-to-price-mobile-bar-packages/).
 
 ## Full service
 

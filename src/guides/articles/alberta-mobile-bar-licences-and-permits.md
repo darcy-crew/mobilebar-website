@@ -15,7 +15,7 @@ The front door is [aglc.ca](https://aglc.ca/). Policies change. If this page and
 
 ## Dry hire is a different question, not a free pass
 
-Dry hire means the client supplies the alcohol and you supply the bar, and usually the people who pour. Full service means you supply the liquor as well. Bubbles and Brews operates as a dry hire. That sentence is a description of one business, not a ruling.
+Dry hire means the client supplies the alcohol and you supply the bar, and usually the people who pour. Full service means you supply the liquor as well. Bubbles and Brews Canada operates as a dry hire. That sentence is a description of one business, not a ruling.
 
 AGLC cares about who sells or provides liquor, and about the place where it is served. A host might need a special-event licence even when a mobile bar is only the furniture and the staff. You might need something else if you sell, deliver, or store liquor. Do not guess which side of that line you are on. Ask AGLC, in writing if you can, and keep the answer with the contract. Tell them plainly whether you sell liquor or only staff a bar the host has stocked.
 
