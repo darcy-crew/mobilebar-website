@@ -49,4 +49,4 @@ Dry hire revenue is mostly service. Full service revenue includes goods you hope
 
 Deposits still matter in both models. In a dry hire you are holding a date and staff. In full service you may also be buying product you cannot return. Say which costs are committed once the client approves. Booking Desk can track the inquiry, the proposal and the deposit for either model. It does not decide the model. You do.
 
-The startup checklist is coming soon. The line that belongs on it is the sentence at the top of your quote: who brings the drinks. If that sentence is missing, you do not have a model yet. You have a logo.
+The [startup checklist](/assets/downloads/Canadian_Mobile_Bar_Startup_Checklist.pdf) is ready to download. The line that belongs on it is the sentence at the top of your quote: who brings the drinks. If that sentence is missing, you do not have a model yet. You have a logo.

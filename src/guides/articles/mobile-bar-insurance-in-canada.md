@@ -61,4 +61,4 @@ Insurance does not replace a safety habit. Glass on a dance floor, an unsecured 
 
 Save the policy, the certificate, the broker’s email that explains liquor liability, and the expiry date. Set a reminder a month before renewal, which is when you will be busiest and most likely to let it lapse. When a venue asks for a limit you do not carry, you want to discover that on Tuesday, not at load-in.
 
-The startup checklist file is coming soon. The insurance line on it should be a conversation with a licensed broker, not a brand name picked off a list.
+The [startup checklist file](/assets/downloads/Canadian_Mobile_Bar_Startup_Checklist.pdf) is ready to download. The insurance line on it should be a conversation with a licensed broker, not a brand name picked off a list.

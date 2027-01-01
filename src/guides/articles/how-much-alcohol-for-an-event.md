@@ -48,7 +48,7 @@ Over-buying is the usual fear. Under-buying alcohol is awkward. Under-buying wat
 
 ## A short worksheet you can copy
 
-Until the downloadable file is ready, this is the list to keep with the inquiry.
+The [downloadable worksheet](/assets/downloads/Mobile_Bar_Alcohol_Planning_Worksheet.pdf) is ready. This is the list to keep with the inquiry.
 
 - Date, hours the bar is open, and guest count, with a note on how many are children.
 - Dry hire or supply. Who is paying for the product.

@@ -45,4 +45,4 @@ File on the schedule CRA assigns, not when you remember. Late filing has its own
 
 Business registration more broadly is covered in [How to start a mobile bar in Canada](/guides/how-to-start-a-mobile-bar-in-canada/), with links to the federal start-a-business pages and Alberta’s registration pages. Licensing is a different ministry again.
 
-The checklist file is coming soon. The GST line on it should be: read the three CRA links above, measure your supplies against the published $30,000 tests, and ask an accountant before you assume you are still a small supplier.
+The [checklist file](/assets/downloads/Canadian_Mobile_Bar_Startup_Checklist.pdf) is ready to download. The GST line on it should be: read the three CRA links above, measure your supplies against the published $30,000 tests, and ask an accountant before you assume you are still a small supplier.

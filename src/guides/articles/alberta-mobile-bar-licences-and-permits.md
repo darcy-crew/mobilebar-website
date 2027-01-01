@@ -58,4 +58,4 @@ Then ask AGLC which licence, if any, you need, which licence the host needs, and
 
 Insurance does not cure a missing licence. Read [Mobile bar insurance in Canada](/guides/mobile-bar-insurance-in-canada/) after you know which hat you are wearing. GST is a separate desk: [GST for mobile bar owners](/guides/gst-for-mobile-bar-owners/).
 
-The checklist that goes with the startup guides is coming soon. Until it is a file, the practical version is this: describe the service, ask AGLC, confirm food rules if you handle food, confirm ProServe on aglc.ca, and do not take a date you cannot licence.
+The checklist that goes with the startup guides is the [Canadian startup checklist](/assets/downloads/Canadian_Mobile_Bar_Startup_Checklist.pdf). The practical version is this: describe the service, ask AGLC, confirm food rules if you handle food, confirm ProServe on aglc.ca, and do not take a date you cannot licence.

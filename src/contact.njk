@@ -1,11 +1,12 @@
 ---
 layout: page.njk
 title: Contact
-description: Contact mobilebar.ca. A public email address is not published yet. The form comes to the people behind the site.
-deck: Send a note with the form. A public contact email will be added when one is chosen.
+description: Contact mobilebar.ca at hello@mobilebar.ca or with the form. Messages go to the people behind the site.
+deck: Email hello@mobilebar.ca or send a note with the form.
 ---
-<p>A public contact email will be added: <span class="blank">[Contact email]</span>.</p>
-<p>Social accounts for mobilebar.ca are not set up. The accounts below belong to Bubbles and Brews Canada, the bar, and are labelled that way. They are not mobilebar.ca accounts.</p>
+<p>Email: <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+<p>Follow mobilebar.ca on <a href="{{ site.instagram }}">Instagram</a> and <a href="{{ site.facebook }}">Facebook</a>.</p>
+<p>The accounts below belong to Bubbles and Brews Canada, the bar, and are labelled that way. They are not mobilebar.ca accounts.</p>
 <ul>
   <li>Bubbles and Brews Canada on Instagram: <a href="https://www.instagram.com/bubblesandbrewscanada">instagram.com/bubblesandbrewscanada</a></li>
   <li>Bubbles and Brews Canada on Facebook: <a href="https://www.facebook.com/bubblesandbrewscanada">facebook.com/bubblesandbrewscanada</a></li>
@@ -14,6 +15,7 @@ deck: Send a note with the form. A public contact email will be added when one i
 
 <h2>Send a message</h2>
 <form class="form" name="contact" method="POST" action="/thank-you/message/" data-netlify="true" netlify-honeypot="bot-field">
+  <input type="hidden" name="subject" value="mobilebar.ca contact form">
   <p class="honeypot">
     <label>Do not fill this out: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
   </p>
