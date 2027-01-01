@@ -1,0 +1,32 @@
+{% set crumbs = [{ name: "Home", url: "/" }] %}
+{% if breadcrumbParent %}
+  {% set crumbs = (crumbs.push({ name: breadcrumbParent, url: breadcrumbParentUrl }), crumbs) %}
+{% endif %}
+{% if breadcrumbParent2 %}
+  {% set crumbs = (crumbs.push({ name: breadcrumbParent2, url: breadcrumbParent2Url }), crumbs) %}
+{% endif %}
+{% if tags and "guide" in tags %}
+  {% set crumbs = [{ name: "Home", url: "/" }, { name: "Guides", url: "/guides/" }] %}
+  {% for cat in categories %}
+    {% if cat.slug == category %}
+      {% set crumbs = (crumbs.push({ name: cat.name, url: "/guides/" + cat.slug + "/" }), crumbs) %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+{% set crumbs = (crumbs.push({ name: title, url: page.url }), crumbs) %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {%- for crumb in crumbs %}
+    {
+      "@type": "ListItem",
+      "position": {{ loop.index }},
+      "name": {{ crumb.name | json | safe }},
+      "item": "{{ site.url }}{{ crumb.url }}"
+    }{% if not loop.last %},{% endif %}
+    {%- endfor %}
+  ]
+}
+</script>

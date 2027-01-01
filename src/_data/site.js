@@ -2,8 +2,11 @@ export default {
   name: "mobilebar.ca",
   url: "https://mobilebar.ca",
   description:
-    "Startup resources, premium guides, giveaways, and podcasts or webinars for people starting a mobile bar in Canada.",
+    "Cindy shares practical Canadian guides for starting and running a mobile bar, backed by Bubbles and Brews experience.",
+  email: "hello@mobilebar.ca",
+  instagram: "https://www.instagram.com/mobilebar.ca/",
+  facebook: "https://www.facebook.com/profile.php?id=61598094910694",
   bookingDesk: "https://bookingdesk.ca/",
   bubbles: "https://bubblesandbrews.ca/",
-  year: 2026,
+  year: 2027,
 };

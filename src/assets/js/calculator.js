@@ -81,7 +81,8 @@
       hours +
       " hours × " +
       rate +
-      " drinks per guest per hour = about " +
+      (rate === 1 ? " drink" : " drinks") +
+      " per guest per hour = about " +
       number.format(Math.round(drinks)) +
       " drinks.";
 

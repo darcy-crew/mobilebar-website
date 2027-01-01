@@ -1,7 +1,8 @@
 ---
 layout: page.njk
 title: Booking and clients
-description: Guides on answering mobile bar inquiries, asking the questions that matter, and keeping a booking from slipping away.
+seoTitle: "Mobile Bar Bookings and Client Replies | mobilebar.ca"
+description: "Guides on answering mobile bar inquiries, asking the questions that change a quote, and keeping a Canadian booking from slipping away."
 deck: Reply to inquiries, ask the questions that matter, and keep a booking from slipping away.
 breadcrumbParent: Guides
 breadcrumbParentUrl: /guides/
@@ -12,6 +13,7 @@ breadcrumbParentUrl: /guides/
   {% endfor %}
 </nav>
 <div class="grid-2" style="margin-top:1.5rem">
+  {% set cardHeading = 2 %}
   {% for guide in collections.guides %}
     {% if guide.data.category == "booking-clients" %}
       {% include "partials/guide-card.njk" %}

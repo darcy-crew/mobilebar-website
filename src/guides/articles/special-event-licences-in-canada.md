@@ -1,6 +1,7 @@
 ---
 title: Special event licences in Canada
-description: Who may need a special-event liquor licence in Canada depends on who sells or provides the liquor, and on the province. This map is incomplete.
+seoTitle: "Mobile Bar Licence Canada: Special Event Rules"
+description: "Mobile bar licence questions in Canada depend on who sells the liquor and the province. This map links Alberta, BC, Ontario and other regulators."
 category: licences-insurance
 order: 3
 date: 2026-12-14
@@ -9,7 +10,7 @@ download: checklist
 regulatory: true
 ---
 
-Canada does not have one national liquor licence for weddings, festivals and corporate parties. Provinces and territories license liquor. A special-event licence, under whatever name that province uses, is often how a host gets permission to sell or provide liquor somewhere that is not already a licensed bar. Whether you, the mobile bar, need to be on that application depends on who sells or provides the liquor. This page is a starting map. The list of agencies below is incomplete. Territories and several provincial programmes are not linked here. Look up the regulator where the event will actually happen.
+A mobile bar licence in Canada is not one national permit. Canada does not have one national liquor licence for weddings, festivals and corporate parties. Provinces and territories license liquor. A special-event licence, under whatever name that province uses, is often how a host gets permission to sell or provide liquor somewhere that is not already a licensed bar. Whether you, the mobile bar, need to be on that application depends on who sells or provides the liquor. This page is a starting map. The list of agencies below is incomplete. Territories and several provincial programmes are not linked here. Look up the regulator where the event will actually happen.
 
 ## The question to ask first
 

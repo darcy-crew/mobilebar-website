@@ -1,6 +1,7 @@
 ---
 title: How to start a mobile bar in Canada
-description: A practical first map for people starting a mobile bar in Canada, from the service you sell to registration, licensing and the first quotes.
+seoTitle: "How to Start a Mobile Bar Business in Canada"
+description: "How to start a mobile bar business in Canada: name the service, check licensing, register the business, and plan insurance, pricing and first quotes."
 category: starting-out
 order: 1
 date: 2026-12-14
@@ -45,7 +46,7 @@ Food is its own file. If you garnish, batch a mixer, or handle ice in a way your
 
 Price from your costs, not from a screenshot of someone else’s package. [How to price mobile bar packages](/guides/how-to-price-mobile-bar-packages/) uses made-up teaching figures so you can see the arithmetic. Those figures are not Bubbles and Brews Canada rates and they are not a survey of the market. Replace every number before you send a quote.
 
-When the first inquiry lands, answer it with questions, not a discount. [Reply to a mobile bar inquiry](/guides/reply-to-a-mobile-bar-inquiry/) lists the ones that change the job: date, place, hours, guests, indoor or outdoor, who holds the licence, dry hire or supply, power and water. The template file is coming soon. The thinking is already in the guide.
+When the first inquiry lands, answer it with questions, not a discount. [Reply to a mobile bar inquiry](/guides/reply-to-a-mobile-bar-inquiry/) lists the ones that change the job: date, place, hours, guests, indoor or outdoor, who holds the licence, dry hire or supply, power and water. The [template file](/assets/downloads/Mobile_Bar_Inquiry_Reply_Template.pdf) is ready to download. The thinking is already in the guide.
 
 For the drinks themselves, use an ordering worksheet rather than a guess in the group chat. [How much alcohol for an event](/guides/how-much-alcohol-for-an-event/) explains the assumptions behind the [alcohol calculator](/tools/alcohol-calculator/). It counts cans and bottles. It does not tell you how to serve.
 
@@ -53,6 +54,6 @@ If you will work outside in a prairie winter, read [Winter mobile bar events in 
 
 ## A system for the date
 
-Inquiries die in inboxes. Booking Desk is the app built for this work: capture the inquiry, send the proposal, keep the booking on a calendar, and collect the deposit. It is a simpler alternative to a general tool such as HoneyBook, aimed at mobile bars. You can read the offer on the [Booking Desk](/booking-desk/) page. The checklist file that matches this guide is still coming soon. The decisions above are the list, in prose, until that file is ready.
+Inquiries die in inboxes. Booking Desk is the app built for this work: capture the inquiry, send the proposal, keep the booking on a calendar, and collect the deposit. It is a simpler alternative to a general tool such as HoneyBook, aimed at mobile bars. You can read the offer on the [Booking Desk](/booking-desk/) page. The [checklist file](/assets/downloads/Canadian_Mobile_Bar_Startup_Checklist.pdf) that matches this guide is ready to download. The decisions above are the list, in prose, as well.
 
 Start with the paragraph that describes your service. Then talk to the regulator, a broker and an accountant about that paragraph, not about a mood board.

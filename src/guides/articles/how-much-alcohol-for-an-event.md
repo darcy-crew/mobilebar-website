@@ -1,6 +1,7 @@
 ---
 title: How much alcohol for an event
-description: Turn a guest count into an ordering estimate for beer, wine, spirits and a non-alcoholic option, using this calculator’s stated drink sizes.
+seoTitle: "How Much Alcohol for a Mobile Bar Event"
+description: "Turn a guest count into an ordering estimate for beer, wine, spirits and a non-alcoholic option, using this calculator’s stated drink sizes."
 category: menus-event-day
 order: 8
 date: 2026-12-14
@@ -48,7 +49,7 @@ Over-buying is the usual fear. Under-buying alcohol is awkward. Under-buying wat
 
 ## A short worksheet you can copy
 
-Until the downloadable file is ready, this is the list to keep with the inquiry.
+The [downloadable worksheet](/assets/downloads/Mobile_Bar_Alcohol_Planning_Worksheet.pdf) is ready. This is the list to keep with the inquiry.
 
 - Date, hours the bar is open, and guest count, with a note on how many are children.
 - Dry hire or supply. Who is paying for the product.

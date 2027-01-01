@@ -22,7 +22,9 @@ The repo includes `netlify.toml`.
 - Publish directory: `_site`
 - Node: 22
 
-After the site is connected, enable Netlify Forms detection so the contact form, the email-list forms, the calculator email form, the coaching waitlist and the topic suggestion are created. Set a notification email in the Netlify form settings so submissions reach a person. Forms post to `/thank-you/` or `/thank-you/message/` and include a honeypot field named `bot-field`.
+The live Netlify project is `mobilebar-ca`, with `https://mobilebar.ca` as the primary URL. Production has been published by manual drop deploys, so connecting this repo for Git continuous deployment is still required before a push to `main` updates the public site.
+
+Enable Netlify Forms detection so the contact form, the email-list forms, the calculator email form, the coaching waitlist and the topic suggestion are created. Set the form notification email to `hello@mobilebar.ca` so submissions reach a person, and confirm that address in Netlify if it is not already a team member. Forms post to `/thank-you/` or `/thank-you/message/` and include a honeypot field named `bot-field`. The public contact email on the site is `hello@mobilebar.ca`.
 
 ## Add a guide
 
@@ -55,7 +57,7 @@ These are printed on the site as blanks or stated as unfinished. Do not invent t
 
 - `[Legal name]` on the privacy policy, terms of use, refund policy, and giveaway rules
 - `[Mailing address]` on those same pages
-- `[Contact email]` on the privacy policy, terms, refund policy, giveaway rules, and the contact page
+- Contact email is now `hello@mobilebar.ca` on the contact page, footer, privacy policy, terms, refund policy and giveaway rules
 - Giveaway rules still need a lawyer. Blanks include contest dates and time zone, prize description and approximate retail value, provinces and territories, whether Quebec is included, the skill-testing question and time limit, no-purchase entry method, entry limit, draw date, draw location, selection method, contact method, response window, household and employee exclusion, substitution rule, odds wording, winner publication, and which rule version governs
 - CASL consent wording, the record of consent, and the removal process (privacy policy and terms)
 - Download licence, once files exist (privacy policy, terms, refund policy)
@@ -63,15 +65,14 @@ These are printed on the site as blanks or stated as unfinished. Do not invent t
 - Payment provider, not yet chosen (refund policy)
 - List of processors besides Netlify, or a confirmation there are none (privacy policy)
 - Site content licence and limitation of liability, and the governing province (terms)
-- Netlify form notification email in the Netlify dashboard (not a page blank, but required before launch mail works)
-- Public contact email, when one exists, replacing the contact-page blank
+- Netlify form notification email in the Netlify dashboard (not a page blank, but required before launch mail works). Use `hello@mobilebar.ca`
+- Connect this GitHub repo to the Netlify project so deploys are not manual drops
 - Starter Kit price, file formats, and preview images, when the kit is ready to sell
 - Pricing calculator, when it exists
-- Checklist, inquiry template, and calculator worksheet files, when they exist
 - Podcast episode and webinar details, only when a real episode or date exists
 - A giveaway, only after finished rules are posted
 - Coaching format and price, only when coaching is actually offered
-- Photos of Darcy, Cindy, and the bar, when real ones are ready
-- Social accounts for mobilebar.ca, if they are created. The Instagram and Facebook links on the contact page are Bubbles and Brews Canada, the bar, and must stay labelled that way
+- Photos of Darcy, when a real one is ready. Photos of Cindy and the bar are already on the site
+- Keep the Bubbles and Brews Canada Instagram and Facebook links labelled as the bar. The mobilebar.ca accounts are Instagram `https://www.instagram.com/mobilebar.ca/` and Facebook `https://www.facebook.com/profile.php?id=61598094910694`
 
 Booking Desk’s price on this site is the approved offer: **$39 CAD per month for the first 6 months, then $49 CAD per month**, with a 14-day trial and no card. Do not replace it with a different price from bookingdesk.ca unless the owner changes this offer.

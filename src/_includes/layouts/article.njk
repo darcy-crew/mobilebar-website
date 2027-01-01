@@ -1,6 +1,7 @@
 ---
 layout: base.njk
 ---
+{% include "partials/breadcrumbs-schema.njk" %}
 <article class="wrap page">
   <nav class="breadcrumbs" aria-label="Breadcrumb">
     <a href="/">Home</a>
@@ -38,15 +39,24 @@ layout: base.njk
   <aside class="card" style="margin-top:2rem">
     <p class="eyebrow">Matched download</p>
     <h2>{{ item.title }}</h2>
-    <p><span class="badge">Coming soon</span></p>
-    <p>{{ item.text }}</p>
-    {% if item.linkLabel %}
-      <p><a href="{{ item.href }}">{{ item.linkLabel }}</a></p>
+    {% if item.available %}
+      <p><span class="badge">Download now</span></p>
+      <p>{{ item.text }}</p>
+      <p><a class="btn btn-primary" href="{{ item.href }}" download>{{ item.button }}</a></p>
+      {% if item.linkLabel %}
+        <p><a href="{{ item.linkHref or item.href }}">{{ item.linkLabel }}</a></p>
+      {% endif %}
+    {% else %}
+      <p><span class="badge">Coming soon</span></p>
+      <p>{{ item.text }}</p>
+      {% if item.linkLabel %}
+        <p><a href="{{ item.href }}">{{ item.linkLabel }}</a></p>
+      {% endif %}
+      {% set id = "article-" + download %}
+      {% set interest = item.interest %}
+      {% set button = item.button %}
+      {% include "partials/signup.njk" %}
     {% endif %}
-    {% set id = "article-" + download %}
-    {% set interest = item.interest %}
-    {% set button = item.button %}
-    {% include "partials/signup.njk" %}
   </aside>
   {% endif %}
   <section class="related" aria-labelledby="related-heading">

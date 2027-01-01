@@ -1,6 +1,7 @@
 ---
 title: How to price mobile bar packages
-description: Build a mobile bar package from your own costs. The worked figures below are made-up teaching numbers, not a market survey and not a real rate.
+seoTitle: "Mobile Bar Startup Costs and Package Pricing Canada"
+description: "Build a mobile bar package from your own startup and event costs. The worked figures are made-up teaching numbers, not a market rate."
 category: pricing
 order: 6
 date: 2026-12-14
@@ -9,7 +10,7 @@ download: starter
 regulatory: false
 ---
 
-A package price is a promise you can still live with after fuel, staff, glassware and a cracked tap. Copying another bar’s public price list feels efficient and usually is not. Their trailer, their city, their insurance and their Saturday are not yours. Bubbles and Brews Canada publishes its own packages on its own site. Those prices are not repeated here, and they are not the lesson. The numbers below are made-up teaching figures. They are not a market survey, not a recommended rate, and not what you should charge.
+Startup costs and a package price are different lists. A package price is a promise you can still live with after fuel, staff, glassware and a cracked tap. This guide does not publish a national startup-cost figure, because the trailer, the province and the insurance quote change the total. Copying another bar’s public price list feels efficient and usually is not. Their trailer, their city, their insurance and their Saturday are not yours. Bubbles and Brews Canada publishes its own packages on its own site. Those prices are not repeated here, and they are not the lesson. The numbers below are made-up teaching figures. They are not a market survey, not a recommended rate, and not what you should charge.
 
 ## Start with a cost sheet, not a vibe
 

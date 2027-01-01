@@ -1,6 +1,7 @@
 ---
 title: Alberta mobile bar licences and permits
-description: Where to look up Alberta liquor licences, private and public special-event permits, food rules and ProServe before you book a bar in Alberta.
+seoTitle: "Mobile Bar Licence Alberta: AGLC Permits and Rules"
+description: "Where to look up a mobile bar licence in Alberta, including AGLC liquor licences, special-event permits, food rules and ProServe."
 category: licences-insurance
 order: 2
 date: 2026-12-14
@@ -9,7 +10,7 @@ download: checklist
 regulatory: true
 ---
 
-Alberta liquor licensing runs through the Alberta Gaming, Liquor and Cannabis Commission, AGLC. If you will pour, sell, or supply liquor at an event in Alberta, AGLC is the office to read before you take a deposit. This guide points at their public pages. It does not tell you that your business is licensed, and it does not describe a workaround.
+A mobile bar licence in Alberta is an AGLC question, not a caption. Alberta liquor licensing runs through the Alberta Gaming, Liquor and Cannabis Commission, AGLC. If you will pour, sell, or supply liquor at an event in Alberta, AGLC is the office to read before you take a deposit. This guide points at their public pages. It does not tell you that your business is licensed, and it does not describe a workaround.
 
 The front door is [aglc.ca](https://aglc.ca/). Policies change. If this page and the AGLC site disagree, the AGLC site is the one that counts. Phone or write them about your own facts. A blog post cannot see your trailer, your contract, or your city.
 
@@ -58,4 +59,4 @@ Then ask AGLC which licence, if any, you need, which licence the host needs, and
 
 Insurance does not cure a missing licence. Read [Mobile bar insurance in Canada](/guides/mobile-bar-insurance-in-canada/) after you know which hat you are wearing. GST is a separate desk: [GST for mobile bar owners](/guides/gst-for-mobile-bar-owners/).
 
-The checklist that goes with the startup guides is coming soon. Until it is a file, the practical version is this: describe the service, ask AGLC, confirm food rules if you handle food, confirm ProServe on aglc.ca, and do not take a date you cannot licence.
+The checklist that goes with the startup guides is the [Canadian startup checklist](/assets/downloads/Canadian_Mobile_Bar_Startup_Checklist.pdf). The practical version is this: describe the service, ask AGLC, confirm food rules if you handle food, confirm ProServe on aglc.ca, and do not take a date you cannot licence.

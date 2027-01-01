@@ -4,7 +4,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addLayoutAlias("article.njk", "layouts/article.njk");
 
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
+  eleventyConfig.addPassthroughCopy({ "src/favicon.ico": "favicon.ico" });
   eleventyConfig.addWatchTarget("src/assets");
+  eleventyConfig.addWatchTarget("src/favicon.ico");
 
   eleventyConfig.addFilter("isoDate", (value) => {
     const date = value instanceof Date ? value : new Date(value);

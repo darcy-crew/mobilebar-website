@@ -1,6 +1,7 @@
 ---
 title: Reply to a mobile bar inquiry
-description: A clear, practical structure for answering a mobile bar inquiry, the questions that change the quote, and how to keep the date from going cold.
+seoTitle: "How to Reply to a Mobile Bar Inquiry"
+description: "A clear, practical structure for answering a mobile bar inquiry, the questions that change the quote, and how to keep the date from going cold."
 category: booking-clients
 order: 9
 date: 2026-12-14
@@ -9,7 +10,7 @@ download: inquiry
 regulatory: false
 ---
 
-The first reply decides whether you look booked or lost. A host who wrote “are you free on 12 August?” is not ready for your life story, and you are not ready to send a price until you know what the day actually is. Answer the same week. Answer with questions. Answer with a next step. The template file is coming soon. The structure below is the template, in prose, until that file exists.
+The first reply decides whether you look booked or lost. A host who wrote “are you free on 12 August?” is not ready for your life story, and you are not ready to send a price until you know what the day actually is. Answer the same week. Answer with questions. Answer with a next step. The [template file](/assets/downloads/Mobile_Bar_Inquiry_Reply_Template.pdf) is ready to download. The structure below is the template, in prose, as well.
 
 ## What the reply is for
 
