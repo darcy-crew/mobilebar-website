@@ -16,7 +16,7 @@ Every mobile bar sells one of two things, even when the website uses softer word
 
 In a dry hire, you bring the bar and the work of running it. The client buys the alcohol, and usually the mixers and the ice, unless your quote says otherwise. You might still sell the hire of glassware, staff, travel and a menu plan. You are not the liquor store.
 
-This is the model Bubbles and Brews Canada uses in Calgary. The bar is a restored vintage Piaggio Ape with two taps, and one of those taps is always non-alcoholic. The client supplies what goes in the other tap and in the bottles. That is a real operating choice, not a slogan. It keeps the business out of stocking, storing and retailing liquor, and it puts the product choice with the host, who often already cares which wine their family drinks.
+This is the model [Bubbles and Brews Canada](https://bubblesandbrews.ca/) uses in Calgary. The bar is a restored vintage Piaggio Ape with two taps, and one of those taps is always non-alcoholic. The client supplies what goes in the other tap and in the bottles. That is a real operating choice, not a slogan. It keeps the business out of stocking, storing and retailing liquor, and it puts the product choice with the host, who often already cares which wine their family drinks.
 
 Dry hire is not “unlicensed by default.” Who needs a liquor permission still depends on who provides the liquor and on the province. In Alberta, ask AGLC about your exact setup. The pages to start from are in [Alberta mobile bar licences and permits](/guides/alberta-mobile-bar-licences-and-permits/). In other provinces, start with [Special event licences in Canada](/guides/special-event-licences-in-canada/). Tell the regulator you do not sell the liquor, and ask what they still need from you and from the host. Write down the answer.
 
@@ -48,6 +48,6 @@ You may publish two packages. Label them with the words “you supply the alcoho
 
 Dry hire revenue is mostly service. Full service revenue includes goods you hope to pour. GST treatment can differ by line. Do not guess. [GST for mobile bar owners](/guides/gst-for-mobile-bar-owners/) points at the CRA pages. Your accountant should see a sample invoice for each model before you send the first real one.
 
-Deposits still matter in both models. In a dry hire you are holding a date and staff. In full service you may also be buying product you cannot return. Say which costs are committed once the client approves. Booking Desk can track the inquiry, the proposal and the deposit for either model. It does not decide the model. You do.
+Deposits still matter in both models. In a dry hire you are holding a date and staff. In full service you may also be buying product you cannot return. Say which costs are committed once the client approves. [Booking Desk](https://bookingdesk.ca/) can track the inquiry, the proposal and the deposit for either model. It does not decide the model. You do.
 
 The [startup checklist](/assets/downloads/Canadian_Mobile_Bar_Startup_Checklist.pdf) is ready to download. The line that belongs on it is the sentence at the top of your quote: who brings the drinks. If that sentence is missing, you do not have a model yet. You have a logo.

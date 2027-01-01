@@ -53,7 +53,7 @@ Say what the price includes, what it excludes, and how tax is shown. Say the dep
 
 ## Keep the thread in one place
 
-Inboxes are where bookings go vague. Booking Desk is built to capture the inquiry, send the proposal, keep the date on a calendar and collect the deposit. That is the job of the first reply once it grows up: a record, not a compliment. The offer is on the [Booking Desk](/booking-desk/) page. You can run this structure from ordinary email until you move. The structure does not depend on the software. The follow-up does get harder without a calendar.
+Inboxes are where bookings go vague. [Booking Desk](https://bookingdesk.ca/) is built to capture the inquiry, send the proposal, keep the date on a calendar and collect the deposit. That is the job of the first reply once it grows up: a record, not a compliment. The offer is on the [Booking Desk](/booking-desk/) page. You can run this structure from ordinary email until you move. The structure does not depend on the software. The follow-up does get harder without a calendar.
 
 If they go quiet, one nudge a few days later is enough. Repeat the date and the missing facts. Do not send a third essay. A host who vanished often booked someone who answered with a clear quote.
 

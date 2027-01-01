@@ -10,7 +10,7 @@ download: starter
 regulatory: false
 ---
 
-Startup costs and a package price are different lists. A package price is a promise you can still live with after fuel, staff, glassware and a cracked tap. This guide does not publish a national startup-cost figure, because the trailer, the province and the insurance quote change the total. Copying another bar’s public price list feels efficient and usually is not. Their trailer, their city, their insurance and their Saturday are not yours. Bubbles and Brews Canada publishes its own packages on its own site. Those prices are not repeated here, and they are not the lesson. The numbers below are made-up teaching figures. They are not a market survey, not a recommended rate, and not what you should charge.
+Startup costs and a package price are different lists. A package price is a promise you can still live with after fuel, staff, glassware and a cracked tap. This guide does not publish a national startup-cost figure, because the trailer, the province and the insurance quote change the total. Copying another bar’s public price list feels efficient and usually is not. Their trailer, their city, their insurance and their Saturday are not yours. [Bubbles and Brews Canada](https://bubblesandbrews.ca/) publishes its own packages on its own site. Those prices are not repeated here, and they are not the lesson. The numbers below are made-up teaching figures. They are not a market survey, not a recommended rate, and not what you should charge.
 
 ## Start with a cost sheet, not a vibe
 
@@ -47,7 +47,7 @@ GST or HST sits outside the package until you decide, on purpose, to quote tax-i
 
 Ask for a deposit that covers the part of the job you cannot resell easily. This guide will not prescribe a percentage. Pick one, put it in the quote, and say when the balance is due. A proposal that says “we’d love to be part of your day” and never mentions money is not a proposal. The inquiry guide shows where the number should sit in the reply: [Reply to a mobile bar inquiry](/guides/reply-to-a-mobile-bar-inquiry/).
 
-Booking Desk is where that proposal can live next to the date and the deposit, instead of in a thread you will not find in June. The app is described on the [Booking Desk](/booking-desk/) page. It does not choose your price. You still have to.
+[Booking Desk](https://bookingdesk.ca/) is where that proposal can live next to the date and the deposit, instead of in a thread you will not find in June. The app is described on the [Booking Desk](/booking-desk/) page. It does not choose your price. You still have to.
 
 ## When a calculator will exist
 

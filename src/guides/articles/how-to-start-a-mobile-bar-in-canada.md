@@ -16,7 +16,7 @@ A mobile bar is a bar that comes to the event. That sentence is the easy part. T
 
 Write one paragraph that a stranger could understand. Say whether you supply the drinks or the client does. Say whether you supply staff, glassware, ice and mix. Say what you will not do. If you cannot write that paragraph, you are not ready to price a trailer.
 
-Two models cover most of the market. In a dry hire, you bring the bar and the skill, and the client supplies the alcohol. In a full-service bar, you also supply what gets poured. Bubbles and Brews Canada, the Calgary bar behind this site, is a dry hire. The difference is not branding. It changes who a liquor regulator will talk to, what an insurer will ask, and what belongs on the invoice. Read [Dry hire versus full service](/guides/dry-hire-vs-full-service/) before you spend money on a build.
+Two models cover most of the market. In a dry hire, you bring the bar and the skill, and the client supplies the alcohol. In a full-service bar, you also supply what gets poured. [Bubbles and Brews Canada](https://bubblesandbrews.ca/), the Calgary bar behind this site, is a dry hire. The difference is not branding. It changes who a liquor regulator will talk to, what an insurer will ask, and what belongs on the invoice. Read [Dry hire versus full service](/guides/dry-hire-vs-full-service/) before you spend money on a build.
 
 Also decide the non-alcoholic offer on day one. A second tap, canned alcohol-free beer, or a proper soda and water setup is part of the service, not a garnish. One tap at Bubbles and Brews Canada is always non-alcoholic. Guests who are driving, pregnant, in recovery, or simply not drinking should not be an afterthought at a wedding.
 
@@ -54,6 +54,6 @@ If you will work outside in a prairie winter, read [Winter mobile bar events in 
 
 ## A system for the date
 
-Inquiries die in inboxes. Booking Desk is the app built for this work: capture the inquiry, send the proposal, keep the booking on a calendar, and collect the deposit. It is a simpler alternative to a general tool such as HoneyBook, aimed at mobile bars. You can read the offer on the [Booking Desk](/booking-desk/) page. The [checklist file](/assets/downloads/Canadian_Mobile_Bar_Startup_Checklist.pdf) that matches this guide is ready to download. The decisions above are the list, in prose, as well.
+Inquiries die in inboxes. [Booking Desk](https://bookingdesk.ca/) is the app built for this work: capture the inquiry, send the proposal, keep the booking on a calendar, and collect the deposit. It is a simpler alternative to a general tool such as HoneyBook, aimed at mobile bars. You can read the offer on the [Booking Desk](/booking-desk/) page. The [checklist file](/assets/downloads/Canadian_Mobile_Bar_Startup_Checklist.pdf) that matches this guide is ready to download. The decisions above are the list, in prose, as well.
 
 Start with the paragraph that describes your service. Then talk to the regulator, a broker and an accountant about that paragraph, not about a mood board.
