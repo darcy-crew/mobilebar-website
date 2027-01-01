@@ -58,8 +58,22 @@
   "sameAs": [
     {{ site.instagram | json | safe }},
     {{ site.facebook | json | safe }},
-    "https://bubblesandbrews.ca/",
-    "https://bookingdesk.ca/"
+    {{ site.bubbles | json | safe }},
+    {{ site.bookingDesk | json | safe }}
+  ],
+  "subOrganization": [
+    {
+      "@type": "Organization",
+      "name": "Booking Desk",
+      "url": {{ site.bookingDesk | json | safe }},
+      "description": "Canadian-owned booking and CRM software for mobile bars"
+    },
+    {
+      "@type": "Organization",
+      "name": "Bubbles and Brews Canada",
+      "url": {{ site.bubbles | json | safe }},
+      "description": "Calgary dry-hire mobile bar"
+    }
   ]
 }
 </script>
