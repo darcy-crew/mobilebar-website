@@ -1,6 +1,7 @@
 ---
 title: Winter mobile bar events in Alberta
-description: Practical notes for running a mobile bar outdoors in an Alberta winter, including cold, power, footing and carbon monoxide. Not a safety certificate.
+seoTitle: "Winter Mobile Bar Events in Alberta"
+description: "Practical notes for running a mobile bar outdoors in an Alberta winter, including cold, power, footing and carbon monoxide. Not a safety certificate."
 category: menus-event-day
 order: 10
 date: 2026-12-14

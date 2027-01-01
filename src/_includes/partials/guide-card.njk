@@ -4,6 +4,10 @@
       <p class="eyebrow">{{ cat.name }}</p>
     {% endif %}
   {% endfor %}
-  <h3>{{ guide.data.title }}</h3>
+  {% if cardHeading == 2 %}
+    <h2>{{ guide.data.title }}</h2>
+  {% else %}
+    <h3>{{ guide.data.title }}</h3>
+  {% endif %}
   <p>{{ guide.data.description }}</p>
 </a>

@@ -1,9 +1,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% set pageTitle = seoTitle if seoTitle else title ~ " | " ~ site.name %}
+{% if seoTitle and "mobilebar.ca" not in seoTitle and "Booking Desk" not in seoTitle %}
+  {% set pageTitle = seoTitle ~ " | mobilebar.ca" %}
+{% endif %}
 <title>{{ pageTitle }}</title>
 <meta name="description" content="{{ description }}">
 <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<link rel="alternate" hreflang="en-CA" href="{{ site.url }}{{ page.url }}">
+<link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ page.url }}">
 <meta name="theme-color" content="#1E2E3D">
 <meta name="robots" content="{{ robots if robots else 'index, follow' }}">
 <meta property="og:site_name" content="mobilebar.ca">
@@ -26,9 +31,12 @@
 <link rel="icon" href="/assets/icons/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="/assets/site.webmanifest">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+{% if page.url == "/" %}
+<link rel="preload" href="/assets/images/logo.webp" as="image" type="image/webp">
+{% endif %}
+<link rel="stylesheet" href="/assets/css/fonts.css">
 <link rel="stylesheet" href="/assets/css/site.css">
 <script type="application/ld+json">
 {
@@ -39,6 +47,7 @@
   "logo": "https://mobilebar.ca/assets/images/logo.png",
   "description": {{ site.description | json | safe }},
   "email": {{ site.email | json | safe }},
+  "areaServed": "CA",
   "contactPoint": {
     "@type": "ContactPoint",
     "email": {{ site.email | json | safe }},
@@ -54,6 +63,61 @@
   ]
 }
 </script>
+{% if page.url == "/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "mobilebar.ca",
+  "url": "https://mobilebar.ca/",
+  "inLanguage": "en-CA",
+  "description": {{ site.description | json | safe }},
+  "publisher": {
+    "@type": "Organization",
+    "name": "mobilebar.ca",
+    "url": "https://mobilebar.ca/"
+  }
+}
+</script>
+{% endif %}
+{% if page.url == "/guides/how-to-start-a-mobile-bar-in-canada/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to start a mobile bar business in Canada",
+  "description": {{ description | json | safe }},
+  "inLanguage": "en-CA",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "name": "Name the service before you name the trailer",
+      "url": "https://mobilebar.ca/guides/how-to-start-a-mobile-bar-in-canada/"
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Decide where you will work and which regulator to ask",
+      "url": "https://mobilebar.ca/guides/alberta-mobile-bar-licences-and-permits/"
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Register the business",
+      "url": "https://mobilebar.ca/guides/how-to-start-a-mobile-bar-in-canada/"
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Take insurance, tax and food questions to the right desks",
+      "url": "https://mobilebar.ca/guides/mobile-bar-insurance-in-canada/"
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Price from your own costs and answer the first inquiry",
+      "url": "https://mobilebar.ca/guides/how-to-price-mobile-bar-packages/"
+    }
+  ]
+}
+</script>
+{% endif %}
 {% if tags and "guide" in tags %}
 <script type="application/ld+json">
 {

@@ -17,3 +17,21 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
     X-XSS-Protection = "0"
+
+[[headers]]
+  for = "/assets/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/assets/photos/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+# Send www straight to the canonical https host. Netlify already redirects
+# missing trailing slashes on the apex domain.
+[[redirects]]
+  from = "https://www.mobilebar.ca/*"
+  to = "https://mobilebar.ca/:splat"
+  status = 301
+  force = true

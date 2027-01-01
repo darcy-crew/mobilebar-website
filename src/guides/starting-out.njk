@@ -1,7 +1,8 @@
 ---
 layout: page.njk
 title: Starting out
-description: Guides for the first decisions when you start a mobile bar in Canada, including dry hire versus full service.
+seoTitle: "Starting a Mobile Bar Business in Canada | mobilebar.ca"
+description: "First decisions for a Canadian mobile bar business, including dry hire versus full service and what to settle before you spend on a build."
 deck: Decide whether a mobile bar fits you, and map the first steps before you spend money on a build.
 breadcrumbParent: Guides
 breadcrumbParentUrl: /guides/
@@ -12,6 +13,7 @@ breadcrumbParentUrl: /guides/
   {% endfor %}
 </nav>
 <div class="grid-2" style="margin-top:1.5rem">
+  {% set cardHeading = 2 %}
   {% for guide in collections.guides %}
     {% if guide.data.category == "starting-out" %}
       {% include "partials/guide-card.njk" %}

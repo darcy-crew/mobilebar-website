@@ -1,6 +1,7 @@
 ---
 title: GST for mobile bar owners
-description: How GST and HST can apply to a Canadian mobile bar, including the small-supplier threshold and why Alberta’s 5 percent is not the national rate.
+seoTitle: "GST for Mobile Bar Owners in Canada"
+description: "How GST and HST can apply to a Canadian mobile bar, including the small-supplier threshold and why Alberta’s 5 percent is not the national rate."
 category: licences-insurance
 order: 5
 date: 2026-12-14

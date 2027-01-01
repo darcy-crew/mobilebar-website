@@ -1,6 +1,7 @@
 ---
 title: Mobile bar insurance in Canada
-description: Questions to ask a licensed insurance broker before you pour at events in Canada, plus consumer information from the Insurance Bureau of Canada.
+seoTitle: "Mobile Bar Insurance in Canada: Broker Questions"
+description: "Questions to ask a licensed insurance broker before you pour at events in Canada, plus consumer information from the Insurance Bureau of Canada."
 category: licences-insurance
 order: 4
 date: 2026-12-14

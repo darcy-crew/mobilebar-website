@@ -1,6 +1,7 @@
 ---
 title: How to start a mobile bar in Canada
-description: A practical first map for people starting a mobile bar in Canada, from the service you sell to registration, licensing and the first quotes.
+seoTitle: "How to Start a Mobile Bar Business in Canada"
+description: "How to start a mobile bar business in Canada: name the service, check licensing, register the business, and plan insurance, pricing and first quotes."
 category: starting-out
 order: 1
 date: 2026-12-14

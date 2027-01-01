@@ -1,6 +1,7 @@
 ---
 title: Dry hire versus full service
-description: Dry hire means the client supplies the drinks. Full service means you do. How to choose a model, with Bubbles and Brews Canada as a dry-hire example.
+seoTitle: "Dry Hire vs Full Service Mobile Bar in Canada"
+description: "Dry hire means the client supplies the drinks. Full service means you do. How to choose a model, with Bubbles and Brews Canada as a dry-hire example."
 category: starting-out
 order: 7
 date: 2026-12-14

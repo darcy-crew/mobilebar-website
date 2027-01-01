@@ -1,7 +1,8 @@
 ---
 layout: page.njk
 title: Pricing and packages
-description: Guides on building mobile bar packages and quotes from your own costs, rather than copying someone else’s price list.
+seoTitle: "Mobile Bar Startup Costs and Pricing Guides | mobilebar.ca"
+description: "Guides on mobile bar startup costs, package pricing and quotes built from your own numbers, rather than a copied price list."
 deck: Build packages and quotes you can explain, using your own costs rather than a copied price list.
 breadcrumbParent: Guides
 breadcrumbParentUrl: /guides/
@@ -12,6 +13,7 @@ breadcrumbParentUrl: /guides/
   {% endfor %}
 </nav>
 <div class="grid-2" style="margin-top:1.5rem">
+  {% set cardHeading = 2 %}
   {% for guide in collections.guides %}
     {% if guide.data.category == "pricing" %}
       {% include "partials/guide-card.njk" %}

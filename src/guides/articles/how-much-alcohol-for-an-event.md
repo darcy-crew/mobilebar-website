@@ -1,6 +1,7 @@
 ---
 title: How much alcohol for an event
-description: Turn a guest count into an ordering estimate for beer, wine, spirits and a non-alcoholic option, using this calculator’s stated drink sizes.
+seoTitle: "How Much Alcohol for a Mobile Bar Event"
+description: "Turn a guest count into an ordering estimate for beer, wine, spirits and a non-alcoholic option, using this calculator’s stated drink sizes."
 category: menus-event-day
 order: 8
 date: 2026-12-14

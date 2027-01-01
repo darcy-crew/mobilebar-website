@@ -1,6 +1,7 @@
 ---
 title: Reply to a mobile bar inquiry
-description: A clear, practical structure for answering a mobile bar inquiry, the questions that change the quote, and how to keep the date from going cold.
+seoTitle: "How to Reply to a Mobile Bar Inquiry"
+description: "A clear, practical structure for answering a mobile bar inquiry, the questions that change the quote, and how to keep the date from going cold."
 category: booking-clients
 order: 9
 date: 2026-12-14
